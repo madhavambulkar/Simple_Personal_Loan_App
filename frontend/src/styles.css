@@ -1,0 +1,304 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17211c;
+  background: #f6f7f4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.topbar {
+  align-items: center;
+  background: #ffffff;
+  border-bottom: 1px solid #dbe2d6;
+  display: flex;
+  justify-content: space-between;
+  min-height: 72px;
+  padding: 0 40px;
+}
+
+.brand {
+  color: #0f5132;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.nav-links {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links button,
+.tabs button {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.auth-layout {
+  align-items: center;
+  display: grid;
+  gap: 56px;
+  grid-template-columns: 1fr minmax(320px, 420px);
+  min-height: calc(100vh - 72px);
+  padding: 56px 8vw;
+}
+
+.auth-copy h1,
+.page-section h1 {
+  font-size: 2.75rem;
+  line-height: 1.1;
+  margin: 0 0 16px;
+  max-width: 780px;
+}
+
+.auth-copy p {
+  color: #4d5a53;
+  font-size: 1.05rem;
+  max-width: 600px;
+}
+
+.eyebrow {
+  color: #116a46;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin: 0 0 12px;
+  text-transform: uppercase;
+}
+
+.form-panel,
+.result-panel {
+  background: #ffffff;
+  border: 1px solid #dbe2d6;
+  border-radius: 8px;
+  box-shadow: 0 20px 50px rgba(23, 33, 28, 0.08);
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+}
+
+.form-panel.full {
+  box-shadow: none;
+  margin-top: 24px;
+}
+
+.tabs {
+  background: #eef4ea;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+}
+
+.tabs button {
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.tabs .active {
+  background: #ffffff;
+  color: #0f5132;
+  font-weight: 800;
+}
+
+label {
+  color: #38443d;
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+input,
+select {
+  border: 1px solid #c9d5c4;
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 10px 12px;
+  width: 100%;
+}
+
+input:focus,
+select:focus {
+  border-color: #0f7a4c;
+  outline: 3px solid rgba(15, 122, 76, 0.16);
+}
+
+.primary-btn {
+  align-items: center;
+  background: #0f7a4c;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  font-weight: 800;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+}
+
+.primary-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.error {
+  color: #b42318;
+  font-weight: 700;
+  margin: 0;
+}
+
+.page-section {
+  padding: 48px 8vw;
+}
+
+.page-section.narrow {
+  margin: 0 auto;
+  max-width: 760px;
+}
+
+.section-header {
+  align-items: center;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+}
+
+.summary-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 32px 0;
+}
+
+.summary-grid article,
+.loan-card {
+  background: #ffffff;
+  border: 1px solid #dbe2d6;
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.summary-grid span,
+dt {
+  color: #607069;
+  font-size: 0.9rem;
+}
+
+.summary-grid strong {
+  display: block;
+  font-size: 2rem;
+  margin-top: 8px;
+}
+
+.loan-list {
+  display: grid;
+  gap: 16px;
+}
+
+.loan-card {
+  align-items: center;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1fr auto;
+}
+
+.loan-card h2 {
+  margin: 0 0 6px;
+}
+
+.loan-card p {
+  color: #607069;
+  margin: 0;
+}
+
+.loan-card dl,
+.result-panel dl {
+  display: grid;
+  gap: 14px;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+
+dd {
+  font-weight: 800;
+  margin: 4px 0 0;
+}
+
+.status {
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: 0.78rem;
+  font-weight: 900;
+  padding: 6px 10px;
+}
+
+.status.approved {
+  background: #dff7e8;
+  color: #075a34;
+}
+
+.status.rejected {
+  background: #ffe4df;
+  color: #9a261d;
+}
+
+.status.pending {
+  background: #e7eefc;
+  color: #244b92;
+}
+
+@media (max-width: 760px) {
+  .topbar,
+  .section-header,
+  .nav-links {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .topbar {
+    gap: 14px;
+    padding: 18px 24px;
+  }
+
+  .auth-layout,
+  .summary-grid,
+  .loan-card,
+  .loan-card dl,
+  .result-panel dl {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-layout,
+  .page-section {
+    padding: 32px 24px;
+  }
+
+  .auth-copy h1,
+  .page-section h1 {
+    font-size: 2rem;
+  }
+}
